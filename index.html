@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quote of the Day</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Quote of the Day</h1>
+      <figure id="quote" aria-live="polite">
+        <blockquote id="quote-text"></blockquote>
+        <figcaption id="quote-author"></figcaption>
+      </figure>
+      <div class="actions">
+        <button type="button" id="new-quote">New quote</button>
+        <button
+          type="button"
+          id="favorite-toggle"
+          aria-pressed="false"
+          aria-label="Add to favorites"
+        >
+          <span class="favorite-glyph" aria-hidden="true">☆</span>
+        </button>
+      </div>
+      <p id="storage-notice" role="status" hidden></p>
+    </main>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

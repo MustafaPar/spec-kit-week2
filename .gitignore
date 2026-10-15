@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Test coverage and build output
+coverage/
+dist/
+build/
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+tmp/
+temp/
+scratchpad/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local agent settings (Spec Kit files in .claude/skills/ and .specify/ ARE committed)
+.claude/settings.local.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

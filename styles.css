@@ -1,0 +1,135 @@
+:root {
+  --bg: #f7f5f0;
+  --surface: #ffffff;
+  --text: #1f1d1a;
+  --muted: #5f5a52;
+  --accent: #b5541c;
+  --accent-text: #ffffff;
+  --border: #ddd6ca;
+  --focus: #1a5fb4;
+  --favorite: #c58b00;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171614;
+    --surface: #23211e;
+    --text: #f1ede6;
+    --muted: #b3ab9f;
+    --accent: #e07a3f;
+    --accent-text: #171614;
+    --border: #3a3631;
+    --focus: #8fb8ff;
+    --favorite: #f2c14e;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.5;
+}
+
+main {
+  width: 100%;
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+figure {
+  margin: 0;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+blockquote {
+  margin: 0;
+  font-size: clamp(1.25rem, 4vw, 1.75rem);
+  overflow-wrap: anywhere;
+}
+
+figcaption {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  font:
+    600 1rem system-ui,
+    sans-serif;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+#new-quote {
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+#favorite-toggle {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+#favorite-toggle[aria-pressed="true"] {
+  border-color: var(--favorite);
+  color: var(--favorite);
+}
+
+#storage-notice {
+  margin-top: 1rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+[hidden] {
+  display: none !important;
+}
