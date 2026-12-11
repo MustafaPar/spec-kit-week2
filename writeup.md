@@ -34,7 +34,8 @@ the command. Three skills were run with no arguments.
 
 ### Review prompts between stages (the human review gate)
 
-I reviewed each artifact before moving on. Two of those reviews led to changes.
+I ran the skills and, between stages, asked Claude Code to review and clean up two of the
+artifacts. Both review prompts led to changes.
 
 **After `/speckit-specify`, before `/speckit-plan`:**
 
@@ -70,8 +71,9 @@ I reviewed each artifact before moving on. Two of those reviews led to changes.
 >
 > Report whether any placeholders or inconsistencies remain.
 
-After `/speckit-implement` and before `/speckit-converge`, I carried out the manual browser
-scenarios in `quickstart.md` (task T028). They are summarized in section 3.
+After `/speckit-implement` and before `/speckit-converge`, the manual browser scenarios in
+`quickstart.md` (task T028) were carried out. Section 3 summarizes them and says which checks I
+am recorded as running.
 
 ## 2. Spec refinement: before and after
 
@@ -121,7 +123,7 @@ User Story 2 had no acceptance scenario for one quote, and there was no FR-005 o
 > different quote, disable the button, or show an error.
 
 The same review also trimmed the scope. The first draft had added a "view all favorites" list
-that the assignment never asked for, so I removed it. That review also took out the template
+that the assignment never asked for, so it was removed. That review also took out the template
 placeholders the first draft had left in.
 
 ### How the refinement changed the plan, the code, and the tests
@@ -153,13 +155,20 @@ looping picker would have passed every one of them.
 
 ## 3. Convergence outcome
 
-One `/speckit-implement` pass completed all 28 tasks (T001–T028). Before `/speckit-converge`, I
-checked the page by hand in Chrome:
+One `/speckit-implement` pass completed all 28 tasks (T001–T028). Before `/speckit-converge`, the
+page was checked in Chrome. My prompt history shows that I reported these checks as passed:
+
+- The page loads and shows a quote and its author.
+- "New quote" shows a different quote on every click.
+- The favorite button changes to its active state, and favorites persist after a reload.
+
+The other Chrome checks are listed below with their results. The surviving records do not show
+who ran them:
 
 - Quotes vary across reloads.
 - 20 presses of "New quote" showed no immediate repeats.
 - The page works with only the keyboard.
-- Favorites can be added and removed, and they persist after a reload.
+- Favorites can be removed.
 - Corrupted stored favorites don't crash the page.
 - Blocked storage shows the warning, and the page keeps working.
 
