@@ -7,6 +7,8 @@ quote" button, and lets the visitor favorite a quote so it stays favorited after
 Code as the coding agent. The `/speckit-*` skills were run in the agent's chat inside the project
 directory.
 
+The reflections are based on my own thoughts and were translated from Turkish into English with AI assistance.
+
 **Where things are**:
 
 | What                  | Path                                                                        |
@@ -194,10 +196,6 @@ through the Chrome DevTools Protocol:
 
 ## 4. What I learned
 
-Spec-driven development felt like overhead at the start. The templates and stages produced long
-documents and placeholders that I had to review and trim for a page with only three features.
-It paid off at the one-quote edge case. Settling "different quote" versus "only one quote" in
-the spec made the plan choose a picker that cannot loop, and made the tasks include tests that
-would catch a looping picker. Without that, a plausible-looking retry loop could have passed
-every test. The biggest benefit was that `/speckit-converge` had a precise spec to check
-against, so "Converged" meant something specific I could verify.
+I think it was useful because, although preparing a plan may look like a waste of time, it actually
+saved us time. I find it more reliable when AI works according to predefined requirements. I would
+also like to use this method in my own projects.
